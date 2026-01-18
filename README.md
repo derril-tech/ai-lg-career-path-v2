@@ -2,8 +2,6 @@
 **Powered by LangGraph + OpenAI**
 
 
-🌐 **[View Live Application](https://ai-lg-career-path.vercel.app)**
-
 > **Transform your career trajectory with AI. Paste your resume, choose your target role, and get a personalized skills analysis with an actionable learning roadmap—in seconds.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -247,9 +245,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-
-[Live Demo](https://ai-lg-career-path.vercel.app) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
